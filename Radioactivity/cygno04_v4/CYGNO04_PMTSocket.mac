@@ -1,0 +1,25 @@
+# CYGNO-04 v4 background source: PMTSocket (PMT_socket.stl), written by Radioactivity/build.py
+# submit_jobs_lngs.py rewrites /gps/ion, /run/beamOn, /CYGNO/outfile and /random/setSeeds per job
+
+# GENERATION OF RADIOACTIVE PARTICLES
+/gps/particle ion
+/gps/ion 19 40
+/gps/energy 0. keV
+# uniform in cad_PMTSocket_physical: points are drawn in this box (world frame) and kept if inside the volume
+/gps/pos/shape Para
+/gps/pos/centre 0 0 0.1 cm
+/gps/pos/halfx 18 cm
+/gps/pos/halfy 44 cm
+/gps/pos/halfz 111 cm
+/gps/pos/type Volume
+/gps/pos/confine cad_PMTSocket_physical
+
+# Physics: radioactive decay enabled
+/process/had/rdm/thresholdForVeryLongDecayTime 1.0e+60 year
+/run/initialize
+/run/verbose 0
+/event/verbose 0
+/tracking/verbose 0
+/CYGNO/outfile CYGNO04_PMTSocket
+/random/setSeeds 575841909 838392975
+/run/beamOn 10000

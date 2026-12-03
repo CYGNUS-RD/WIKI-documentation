@@ -1,0 +1,25 @@
+# CYGNO-04 v4 background source: PMMA (PMMA.stl), written by Radioactivity/build.py
+# submit_jobs_lngs.py rewrites /gps/ion, /run/beamOn, /CYGNO/outfile and /random/setSeeds per job
+
+# GENERATION OF RADIOACTIVE PARTICLES
+/gps/particle ion
+/gps/ion 19 40
+/gps/energy 0. keV
+# uniform in cad_PMMABox_physical: points are drawn in this box (world frame) and kept if inside the volume
+/gps/pos/shape Para
+/gps/pos/centre -2.5 -1 0.1 cm
+/gps/pos/halfx 41 cm
+/gps/pos/halfy 56 cm
+/gps/pos/halfz 107 cm
+/gps/pos/type Volume
+/gps/pos/confine cad_PMMABox_physical
+
+# Physics: radioactive decay enabled
+/process/had/rdm/thresholdForVeryLongDecayTime 1.0e+60 year
+/run/initialize
+/run/verbose 0
+/event/verbose 0
+/tracking/verbose 0
+/CYGNO/outfile CYGNO04_PMMA
+/random/setSeeds 575841909 838392975
+/run/beamOn 10000

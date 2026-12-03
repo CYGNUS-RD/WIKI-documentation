@@ -1,0 +1,40 @@
+==============================================================
+
+Sample:		camera lens, CYGNO, EHDl imaging, EHD-25085/C, 
+		4/3 Format lens, f=25mm, F 0.85, Cmount
+mass:		0.64555 kg
+live time:	226797 s
+detector:	GeMPI1
+
+radionuclide concentrations:
+
+Th-232:
+Ra-228:		< 0.11 Bq/piece
+Th-228:		(0.10 +- 0.02) Bq/piece	
+
+U-238:
+Ra-226		(0.21 +- 0.02) Bq/piece
+Th-234		< 2.1 Bq/piece
+Pa-234m		< 3.0 Bq/piece
+
+U-235:
+U-235		(0.08 +- 0.04) Bq/piece
+Ac-227		(35 +- 10) Bq/piece
+
+K-40:		(50 +- 5) Bq/piece
+
+Cs-137:		< 30 mBq/piece
+
+Co-60:		< 19 mBq/piece		@ start of measurement: 02-FEB-2026
+
+La-138:		(60 +- 7) Bq/piece
+
+upper limits with k=1.645, 
+uncertainties are given with k=1 (approx. 68% CL); 
+
+Ra-228 from Ac-228; 
+Th-228 from Pb-212 & Bi-212 & Tl-208; 
+Ra-226 from Pb-214 & Bi-214; 
+U-235 from U-235 & Ra-226/Pb-214/Bi-214;
+Ac-227 from Th-227 & Ra-223 & Rn-219 & Pb-211 & Bi-211 & Tl-207;
+==============================================================

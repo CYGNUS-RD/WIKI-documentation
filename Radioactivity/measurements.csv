@@ -1,0 +1,224 @@
+component,sample,used_in,chain,isotope,technique,type,value_Bq_kg,err_Bq_kg,lab,date,report,cell,note
+GEM,LIME_standard,LIME,238U,234Th,HPGe,M,0.1626,,"Laubenstein, LNGS",,,Activity!A2,Standard GEM foil (LIME); Bq/kg derived from mBq/piece over a 6.15 g foil
+GEM,LIME_standard,LIME,238U,226Ra,HPGe,M,0.03252,,"Laubenstein, LNGS",,,Activity!A3,
+GEM,LIME_standard,LIME,235U,235U,HPGe,L,0.01577,,"Laubenstein, LNGS",,,Activity!A4,
+GEM,LIME_standard,LIME,232Th,228Ra,HPGe,L,0.03089,,"Laubenstein, LNGS",,,Activity!A5,
+GEM,LIME_standard,LIME,232Th,228Th,HPGe,L,0.01561,,"Laubenstein, LNGS",,,Activity!A6,
+GEM,LIME_standard,LIME,40K,40K,HPGe,L,0.3577,,"Laubenstein, LNGS",,,Activity!A7,
+GEM,LIME_standard,LIME,137Cs,137Cs,HPGe,L,0.00813,,"Laubenstein, LNGS",,,Activity!A8,
+GEM,LIME_standard,LIME,60Co,60Co,HPGe,L,0.00748,,"Laubenstein, LNGS",,,Activity!A9,
+GEM,CYGNO04_custom-clean,CYGNO-04,238U,234Th,HPGe,L,0.059,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-10-08,2025_10_08_Cygno_GEM.pdf,Activity!A268,CYGNO-04 GEM foils (custom clean); HPGe 40K revised following the Tozzi PhD thesis
+GEM,CYGNO04_custom-clean,CYGNO-04,238U,234mPa,HPGe,L,0.00021,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-10-08,2025_10_08_Cygno_GEM.pdf,Activity!A269,
+GEM,CYGNO04_custom-clean,CYGNO-04,238U,226Ra,HPGe,M,0.017,0.003,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-10-08,2025_10_08_Cygno_GEM.pdf,Activity!A270,
+GEM,CYGNO04_custom-clean,CYGNO-04,232Th,228Ra,HPGe,M,0.008,0.003,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-10-08,2025_10_08_Cygno_GEM.pdf,Activity!A271,
+GEM,CYGNO04_custom-clean,CYGNO-04,232Th,228Th,HPGe,M,0.006,0.002,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-10-08,2025_10_08_Cygno_GEM.pdf,Activity!A272,
+GEM,CYGNO04_custom-clean,CYGNO-04,235U,235U,HPGe,L,0.0064,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-10-08,2025_10_08_Cygno_GEM.pdf,Activity!A273,
+GEM,CYGNO04_custom-clean,CYGNO-04,40K,40K,HPGe,M,0.1,0.03,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-10-08,2025_10_08_Cygno_GEM.pdf,Activity!A274,
+GEM,CYGNO04_custom-clean,CYGNO-04,137Cs,137Cs,HPGe,L,0.0018,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-10-08,2025_10_08_Cygno_GEM.pdf,Activity!A275,
+GEM,CYGNO04_custom-clean,CYGNO-04,60Co,60Co,HPGe,L,0.003,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-10-08,2025_10_08_Cygno_GEM.pdf,Activity!A276,
+GEM,CYGNO04_custom-clean,CYGNO-04,238U,238U,ICP-MS,L,0.00329,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-10-08,2025_10_08_Cygno_GEM.pdf,Activity!A279,elemental U converted to 238U activity; report 8/10/2025
+GEM,CYGNO04_custom-clean,CYGNO-04,232Th,232Th,ICP-MS,L,0.00231,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-10-08,2025_10_08_Cygno_GEM.pdf,Activity!A280,elemental Th converted to 232Th activity
+GEM,CYGNO04_custom-clean,CYGNO-04,40K,40K,ICP-MS,M,0.0749,0.01732,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-10-08,2025_10_08_Cygno_GEM.pdf,Activity!A281,elemental K converted to 40K activity
+CameraBody,ORCA-Flash4.0_LIME,LIME,238U,234Th,HPGe,M,3.163,,"Laubenstein, LNGS",,,Activity!A20,"Hamamatsu ORCA-Flash4.0 (LIME); Hamamatsu, orca-flash4.0"
+CameraBody,ORCA-Flash4.0_LIME,LIME,238U,226Ra,HPGe,M,0.8135,,"Laubenstein, LNGS",,,Activity!A21,
+CameraBody,ORCA-Flash4.0_LIME,LIME,235U,235U,HPGe,M,0.1808,,"Laubenstein, LNGS",,,Activity!A22,
+CameraBody,ORCA-Flash4.0_LIME,LIME,232Th,228Ra,HPGe,M,0.949,,"Laubenstein, LNGS",,,Activity!A23,
+CameraBody,ORCA-Flash4.0_LIME,LIME,232Th,228Th,HPGe,M,0.949,,"Laubenstein, LNGS",,,Activity!A24,
+CameraBody,ORCA-Flash4.0_LIME,LIME,40K,40K,HPGe,M,0.8587,,"Laubenstein, LNGS",,,Activity!A25,
+CameraBody,ORCA-Flash4.0_LIME,LIME,137Cs,137Cs,HPGe,M,0.04067,,"Laubenstein, LNGS",,,Activity!A26,
+CameraBody,ORCA-Flash4.0_LIME,LIME,60Co,60Co,HPGe,L,0.005423,,"Laubenstein, LNGS",,,Activity!A27,
+CameraBody,ORCA-Quest_C15550-20UP,CYGNO-04,238U,234Th,HPGe,M,3,1,"Laubenstein, LNGS",2023-09-18,,Activity!A284,"Hamamatsu ORCA-Quest C15550-20UP; Same values as the 'Camera ORCA Quest' block (Activity!A83), which has no errors. 235U = 1.9e-4 Bq/kg is ~700x below the natural ratio to 238U: check against the report; HAMAMATSU, mod. C15550-20UP"
+CameraBody,ORCA-Quest_C15550-20UP,CYGNO-04,238U,234mPa,HPGe,M,2.2,0.4,"Laubenstein, LNGS",2023-09-18,,Activity!A285,18/9/2023
+CameraBody,ORCA-Quest_C15550-20UP,CYGNO-04,238U,226Ra,HPGe,M,0.6,0.06,"Laubenstein, LNGS",2023-09-18,,Activity!A286,
+CameraBody,ORCA-Quest_C15550-20UP,CYGNO-04,235U,235U,HPGe,M,0.00019,3e-05,"Laubenstein, LNGS",2023-09-18,,Activity!A287,
+CameraBody,ORCA-Quest_C15550-20UP,CYGNO-04,232Th,228Ra,HPGe,M,0.8,0.1,"Laubenstein, LNGS",2023-09-18,,Activity!A288,
+CameraBody,ORCA-Quest_C15550-20UP,CYGNO-04,232Th,228Th,HPGe,M,1.3,0.7,"Laubenstein, LNGS",2023-09-18,,Activity!A289,
+CameraBody,ORCA-Quest_C15550-20UP,CYGNO-04,40K,40K,HPGe,M,1.4,0.2,"Laubenstein, LNGS",2023-09-18,,Activity!A290,
+CameraBody,ORCA-Quest_C15550-20UP,CYGNO-04,137Cs,137Cs,HPGe,L,0.0045,,"Laubenstein, LNGS",2023-09-18,,Activity!A291,
+CameraLens,Schneider-Xenon,LIME; CYGNO-04 candidate,238U,234Th,HPGe,M,4.215,,"Laubenstein, LNGS",,,Activity!A30,Schneider Xenon 25 mm f/0.95 (LIME lens); One of the two CYGNO-04 lens candidates
+CameraLens,Schneider-Xenon,LIME; CYGNO-04 candidate,238U,226Ra,HPGe,M,1.92,,"Laubenstein, LNGS",,,Activity!A31,
+CameraLens,Schneider-Xenon,LIME; CYGNO-04 candidate,235U,235U,HPGe,M,0.1452,,"Laubenstein, LNGS",,,Activity!A32,
+CameraLens,Schneider-Xenon,LIME; CYGNO-04 candidate,232Th,228Ra,HPGe,M,0.3607,,"Laubenstein, LNGS",,,Activity!A33,
+CameraLens,Schneider-Xenon,LIME; CYGNO-04 candidate,232Th,228Th,HPGe,M,0.3653,,"Laubenstein, LNGS",,,Activity!A34,
+CameraLens,Schneider-Xenon,LIME; CYGNO-04 candidate,40K,40K,HPGe,M,51.52,,"Laubenstein, LNGS",,,Activity!A35,
+CameraLens,Schneider-Xenon,LIME; CYGNO-04 candidate,137Cs,137Cs,HPGe,L,0.0267,,"Laubenstein, LNGS",,,Activity!A36,
+CameraLens,Schneider-Xenon,LIME; CYGNO-04 candidate,60Co,60Co,HPGe,L,0.04637,,"Laubenstein, LNGS",,,Activity!A37,
+CameraLens,Schneider-Xenon,LIME; CYGNO-04 candidate,138La,138La,HPGe,M,2.436,,"Laubenstein, LNGS",,,Activity!A38,
+CameraLens,EHD-25085,CYGNO-04 candidate,232Th,228Ra,HPGe,L,0.1704,,"Laubenstein, LNGS (GeMPI1, 226797 s live)",2026-02-02,20260422_gamma_camera_lens_EHD-25085_C_CYGNO.txt,Activity!A294,"EHD imaging EHD-25085/C, 4/3, f=25 mm, F0.85, C-mount; Report in Bq/piece; Bq/kg = Bq/piece / 0.64555 kg. 227Ac far out of equilibrium with 235U, confirmed by Laubenstein (2026-10-01): Th-227, Ra-223, Rn-219, Pb-211, Bi-211, Tl-207 lines clearly seen; @ start of measurement: 02-FEB-2026, EHDl imaging, EHD-25085/C 4/3 Format lens, f=25mm, F 0.85, Cmount"
+CameraLens,EHD-25085,CYGNO-04 candidate,232Th,228Th,HPGe,M,0.1549,0.03098,"Laubenstein, LNGS (GeMPI1, 226797 s live)",2026-02-02,20260422_gamma_camera_lens_EHD-25085_C_CYGNO.txt,Activity!A295,
+CameraLens,EHD-25085,CYGNO-04 candidate,238U,226Ra,HPGe,M,0.3253,0.03098,"Laubenstein, LNGS (GeMPI1, 226797 s live)",2026-02-02,20260422_gamma_camera_lens_EHD-25085_C_CYGNO.txt,Activity!A296,
+CameraLens,EHD-25085,CYGNO-04 candidate,238U,234Th,HPGe,L,3.253,,"Laubenstein, LNGS (GeMPI1, 226797 s live)",2026-02-02,20260422_gamma_camera_lens_EHD-25085_C_CYGNO.txt,Activity!A297,
+CameraLens,EHD-25085,CYGNO-04 candidate,238U,234mPa,HPGe,L,4.647,,"Laubenstein, LNGS (GeMPI1, 226797 s live)",2026-02-02,20260422_gamma_camera_lens_EHD-25085_C_CYGNO.txt,Activity!A298,
+CameraLens,EHD-25085,CYGNO-04 candidate,235U,235U,HPGe,M,0.1239,0.06196,"Laubenstein, LNGS (GeMPI1, 226797 s live)",2026-02-02,20260422_gamma_camera_lens_EHD-25085_C_CYGNO.txt,Activity!A299,
+CameraLens,EHD-25085,CYGNO-04 candidate,235U,227Ac,HPGe,M,54.22,15.49,"Laubenstein, LNGS (GeMPI1, 226797 s live)",2026-02-02,20260422_gamma_camera_lens_EHD-25085_C_CYGNO.txt,Activity!A300,
+CameraLens,EHD-25085,CYGNO-04 candidate,40K,40K,HPGe,M,77.45,7.745,"Laubenstein, LNGS (GeMPI1, 226797 s live)",2026-02-02,20260422_gamma_camera_lens_EHD-25085_C_CYGNO.txt,Activity!A301,
+CameraLens,EHD-25085,CYGNO-04 candidate,137Cs,137Cs,HPGe,L,0.04647,,"Laubenstein, LNGS (GeMPI1, 226797 s live)",2026-02-02,20260422_gamma_camera_lens_EHD-25085_C_CYGNO.txt,Activity!A302,
+CameraLens,EHD-25085,CYGNO-04 candidate,60Co,60Co,HPGe,L,0.0294,,"Laubenstein, LNGS (GeMPI1, 226797 s live)",2026-02-02,20260422_gamma_camera_lens_EHD-25085_C_CYGNO.txt,Activity!A303,
+CameraLens,EHD-25085,CYGNO-04 candidate,138La,138La,HPGe,M,92.9,7,"Laubenstein, LNGS (GeMPI1, 226797 s live)",2026-02-02,20260422_gamma_camera_lens_EHD-25085_C_CYGNO.txt,Activity!A304,
+PMMA,LIME,LIME,238U,226Ra,HPGe,L,0.0035,,"Laubenstein, LNGS",,,Activity!A47,LIME acrylic vessel
+PMMA,LIME,LIME,232Th,228Ra,HPGe,L,0.005,,"Laubenstein, LNGS",,,Activity!A48,
+PMMA,LIME,LIME,232Th,228Th,HPGe,L,0.0045,,"Laubenstein, LNGS",,,Activity!A49,
+PMMA,LIME,LIME,40K,40K,HPGe,L,0.035,,"Laubenstein, LNGS",,,Activity!A50,
+PMMA,DonChamp_DarkSide,reference,238U,226Ra,HPGe,M,5e-05,,LNGS (Laubenstein?),,,Activity!A93,DonChamp acrylic (DarkSide supply); Provenance unclear in the DB: 'claimed to have been measured @LNGS'; Vendor: DonChamp - DARKSIDE
+PMMA,DonChamp_DarkSide,reference,238U,234mPa,HPGe,L,0.0018,,LNGS (Laubenstein?),,,Activity!A94,claimed to have been measured @LNGS
+PMMA,DonChamp_DarkSide,reference,235U,235U,HPGe,L,7e-05,,LNGS (Laubenstein?),,,Activity!A95,
+PMMA,DonChamp_DarkSide,reference,232Th,228Ac,HPGe,L,0.00014,,LNGS (Laubenstein?),,,Activity!A96,
+PMMA,DonChamp_DarkSide,reference,232Th,228Th,HPGe,L,8e-05,,LNGS (Laubenstein?),,,Activity!A97,
+PMMA,DonChamp_DarkSide,reference,40K,40K,HPGe,L,0.00041,,LNGS (Laubenstein?),,,Activity!A98,
+PMMA,DonChamp_DarkSide,reference,137Cs,137Cs,HPGe,L,2.5e-05,,LNGS (Laubenstein?),,,Activity!A99,
+PMMA,CYGNO04,CYGNO-04,238U,238U,ICP-MS,M,0.000691,0.0002099,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_03_24_CYGNO_PMMA.pdf,Activity!A243,CYGNO-04 PMMA sample from the box supplier (Roehm expected); HPGe sample: 24 sheets 40x40x4 mm; elemental U converted to 238U activity; report 24/03/2025
+PMMA,CYGNO04,CYGNO-04,232Th,232Th,ICP-MS,M,0.000553,0.0001667,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_03_24_CYGNO_PMMA.pdf,Activity!A244,elemental Th converted to 232Th activity
+PMMA,CYGNO04,CYGNO-04,40K,40K,ICP-MS,M,0.00443,0.001331,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_03_24_CYGNO_PMMA.pdf,Activity!A245,elemental K converted to 40K activity
+PMMA,CYGNO04,CYGNO-04,238U,234Th,HPGe,L,0.027,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_03_24_CYGNO_PMMA.pdf,Activity!A248,"n. 24 PMMA sheets, each (40 x 40 x 4) mm, CYGNO"
+PMMA,CYGNO04,CYGNO-04,238U,234mPa,HPGe,L,0.016,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_03_24_CYGNO_PMMA.pdf,Activity!A249,
+PMMA,CYGNO04,CYGNO-04,238U,226Ra,HPGe,L,0.0018,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_03_24_CYGNO_PMMA.pdf,Activity!A250,
+PMMA,CYGNO04,CYGNO-04,232Th,228Ra,HPGe,L,0.0015,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_03_24_CYGNO_PMMA.pdf,Activity!A251,
+PMMA,CYGNO04,CYGNO-04,232Th,228Th,HPGe,L,0.0012,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_03_24_CYGNO_PMMA.pdf,Activity!A252,
+PMMA,CYGNO04,CYGNO-04,235U,235U,HPGe,L,0.00085,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_03_24_CYGNO_PMMA.pdf,Activity!A253,
+PMMA,CYGNO04,CYGNO-04,40K,40K,HPGe,L,0.03,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_03_24_CYGNO_PMMA.pdf,Activity!A254,
+PMMA,CYGNO04,CYGNO-04,137Cs,137Cs,HPGe,M,0.0034,0.0005,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_03_24_CYGNO_PMMA.pdf,Activity!A255,
+Nylon66,CYGNO04,CYGNO-04,238U,234Th,HPGe,L,0.016,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)","ICP-MS report 2026-08-03, K added 2026-09-02",2026_08_03_CYGNO_SemiQ_nylon_66.pdf,Activity!A258,"CYGNO-04 N66 (GEM frames, field-cage support); HPGe sample: 12 pcs 35.74x49.83x12.13 mm; ICP-MS uncertainty ~30% (Ferella, 2026-09-11)"
+Nylon66,CYGNO04,CYGNO-04,238U,234mPa,HPGe,L,0.07,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)","ICP-MS report 2026-08-03, K added 2026-09-02",2026_08_03_CYGNO_SemiQ_nylon_66.pdf,Activity!A259,
+Nylon66,CYGNO04,CYGNO-04,238U,226Ra,HPGe,L,0.0011,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)","ICP-MS report 2026-08-03, K added 2026-09-02",2026_08_03_CYGNO_SemiQ_nylon_66.pdf,Activity!A260,
+Nylon66,CYGNO04,CYGNO-04,232Th,228Ra,HPGe,L,0.0013,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)","ICP-MS report 2026-08-03, K added 2026-09-02",2026_08_03_CYGNO_SemiQ_nylon_66.pdf,Activity!A261,
+Nylon66,CYGNO04,CYGNO-04,232Th,228Th,HPGe,M,0.0007,0.0002,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)","ICP-MS report 2026-08-03, K added 2026-09-02",2026_08_03_CYGNO_SemiQ_nylon_66.pdf,Activity!A262,
+Nylon66,CYGNO04,CYGNO-04,235U,235U,HPGe,L,0.00091,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)","ICP-MS report 2026-08-03, K added 2026-09-02",2026_08_03_CYGNO_SemiQ_nylon_66.pdf,Activity!A263,
+Nylon66,CYGNO04,CYGNO-04,40K,40K,HPGe,L,0.0075,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)","ICP-MS report 2026-08-03, K added 2026-09-02",2026_08_03_CYGNO_SemiQ_nylon_66.pdf,Activity!A264,
+Nylon66,CYGNO04,CYGNO-04,137Cs,137Cs,HPGe,L,0.00023,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)","ICP-MS report 2026-08-03, K added 2026-09-02",2026_08_03_CYGNO_SemiQ_nylon_66.pdf,Activity!A265,
+Nylon66,CYGNO04,CYGNO-04,238U,238U,ICP-MS,M,0.00105,0.000315,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)","ICP-MS report 2026-08-03, K added 2026-09-02",2026_08_03_CYGNO_SemiQ_nylon_66.pdf,Activity!A307,elemental U converted to 238U activity
+Nylon66,CYGNO04,CYGNO-04,232Th,232Th,ICP-MS,M,6.1e-05,1.83e-05,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)","ICP-MS report 2026-08-03, K added 2026-09-02",2026_08_03_CYGNO_SemiQ_nylon_66.pdf,Activity!A308,elemental Th converted to 232Th activity
+Nylon66,CYGNO04,CYGNO-04,40K,40K,ICP-MS,M,0.0118,0.00354,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)","ICP-MS report 2026-08-03, K added 2026-09-02",2026_08_03_CYGNO_SemiQ_nylon_66.pdf,Activity!A309,elemental K converted to 40K activity
+FieldCage,kapton-Cu,CYGNO-04,238U,234Th,HPGe,L,0.7238,,"HPGe: Laubenstein, LNGS (analysis D. Pinci talk); ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A224,"Kapton + Cu strips flex (CYGNO-04 field cage); Limits k=1.645, errors 1 sigma. HPGe analysis: agenda.infn.it/event/43515 (low_radioactivity_analysis_v6.pdf); 234Th from 234mPa"
+FieldCage,kapton-Cu,CYGNO-04,238U,226Ra,HPGe,M,0.00683,0.003991,"HPGe: Laubenstein, LNGS (analysis D. Pinci talk); ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A225,Ra226 from Ra226 & Pb214 & Bi214
+FieldCage,kapton-Cu,CYGNO-04,232Th,228Ra,HPGe,L,0.02273,,"HPGe: Laubenstein, LNGS (analysis D. Pinci talk); ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A226,Ra228 from Ac228
+FieldCage,kapton-Cu,CYGNO-04,232Th,228Th,HPGe,M,0.02183,0.01113,"HPGe: Laubenstein, LNGS (analysis D. Pinci talk); ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A227,Th228 from Tl208
+FieldCage,kapton-Cu,CYGNO-04,235U,235U,HPGe,L,0.0114,,"HPGe: Laubenstein, LNGS (analysis D. Pinci talk); ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A228,smaller ROI
+FieldCage,kapton-Cu,CYGNO-04,40K,40K,HPGe,L,0.08671,,"HPGe: Laubenstein, LNGS (analysis D. Pinci talk); ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A229,smaller ROI
+FieldCage,kapton-Cu,CYGNO-04,137Cs,137Cs,HPGe,L,0.003734,,"HPGe: Laubenstein, LNGS (analysis D. Pinci talk); ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A230,smaller ROI
+FieldCage,kapton-Cu,CYGNO-04,238U,238U,ICP-MS,M,0.004359,0.001,"HPGe: Laubenstein, LNGS (analysis D. Pinci talk); ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A233,elemental U converted to 238U activity; report 24/03/2025; Cu mass fration 0.285
+FieldCage,kapton-Cu,CYGNO-04,232Th,232Th,ICP-MS,M,0.004004,0.0011,"HPGe: Laubenstein, LNGS (analysis D. Pinci talk); ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A234,elemental Th converted to 232Th activity
+FieldCage,kapton-Cu,CYGNO-04,40K,40K,ICP-MS,M,0.04967,0.0111,"HPGe: Laubenstein, LNGS (analysis D. Pinci talk); ICP-MS: LNGS chemistry lab (Ferella)",ICP-MS report 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A235,elemental K converted to 40K activity
+FieldCage,PET-Cu,alternative,238U,226Ra,HPGe,L,0.0092,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",HPGe results 2024-02-12; ICP-MS 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A171,PET + Cu strips flex (Serigroup); HPGe report linked in the DB (Drive file 116lQUdfYwz6nnHekT3D78fVWVQaVxdYE) is not accessible; Results sent 12/fev/24
+FieldCage,PET-Cu,alternative,238U,234Th,HPGe,L,0.64,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",HPGe results 2024-02-12; ICP-MS 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A172,https://drive.google.com/file/d/116lQUdfYwz6nnHekT3D78fVWVQaVxdYE/view?usp=drive_link
+FieldCage,PET-Cu,alternative,238U,234mPa,HPGe,L,0.45,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",HPGe results 2024-02-12; ICP-MS 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A173,
+FieldCage,PET-Cu,alternative,235U,235U,HPGe,L,0.022,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",HPGe results 2024-02-12; ICP-MS 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A174,
+FieldCage,PET-Cu,alternative,232Th,228Ra,HPGe,L,0.029,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",HPGe results 2024-02-12; ICP-MS 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A175,
+FieldCage,PET-Cu,alternative,232Th,228Th,HPGe,M,0.03,0.006,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",HPGe results 2024-02-12; ICP-MS 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A176,
+FieldCage,PET-Cu,alternative,40K,40K,HPGe,M,0.21,0.06,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",HPGe results 2024-02-12; ICP-MS 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A177,
+FieldCage,PET-Cu,alternative,137Cs,137Cs,HPGe,L,0.012,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",HPGe results 2024-02-12; ICP-MS 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A178,
+FieldCage,PET-Cu,alternative,238U,238U,ICP-MS,M,0.00173,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",HPGe results 2024-02-12; ICP-MS 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A238,elemental U converted to 238U activity; report 24/03/2025
+FieldCage,PET-Cu,alternative,232Th,232Th,ICP-MS,M,0.00658,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",HPGe results 2024-02-12; ICP-MS 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A239,elemental Th converted to 232Th activity
+FieldCage,PET-Cu,alternative,40K,40K,ICP-MS,M,0.0397,,"HPGe: Laubenstein, LNGS; ICP-MS: LNGS chemistry lab (Ferella)",HPGe results 2024-02-12; ICP-MS 2025-03-24,2025_04_03_CYGNO_Cu_kapton_Cu_Pet.pdf,Activity!A240,elemental K converted to 40K activity
+FieldCage,PET-Cu_glue,alternative,238U,226Ra,HPGe,L,0.024,,"Laubenstein, LNGS",,,Activity!A206,PET + Cu flex with glue; Second block: reanalysis in agenda.infn.it/event/43515 (limits k=1.645)
+FieldCage,PET-Cu_glue,alternative,238U,234Th,HPGe,L,0.53,,"Laubenstein, LNGS",,,Activity!A207,
+FieldCage,PET-Cu_glue,alternative,235U,235U,HPGe,L,0.023,,"Laubenstein, LNGS",,,Activity!A208,
+FieldCage,PET-Cu_glue,alternative,232Th,228Ac,HPGe,L,0.025,,"Laubenstein, LNGS",,,Activity!A209,
+FieldCage,PET-Cu_glue,alternative,40K,40K,HPGe,M,0.28,,"Laubenstein, LNGS",,,Activity!A210,
+FieldCage,PET-Cu_glue,alternative,137Cs,137Cs,HPGe,L,0.012,,"Laubenstein, LNGS",,,Activity!A211,
+FieldCage,PET-Cu_glue,alternative,238U,234Th,HPGe reanalysis,L,0.4442,,"Laubenstein, LNGS",,,Activity!A214,234Th direct
+FieldCage,PET-Cu_glue,alternative,238U,226Ra,HPGe reanalysis,L,0.01128,,"Laubenstein, LNGS",,,Activity!A215,Ra226 from Ra226 & Pb214
+FieldCage,PET-Cu_glue,alternative,232Th,228Ra,HPGe reanalysis,L,0.02453,,"Laubenstein, LNGS",,,Activity!A216,Ra228 from Ac228
+FieldCage,PET-Cu_glue,alternative,232Th,228Th,HPGe reanalysis,M,0.02762,0.007048,"Laubenstein, LNGS",,,Activity!A217,Th228 from Pb212 & Bi212 & Tl208
+FieldCage,PET-Cu_glue,alternative,235U,235U,HPGe reanalysis,L,0.01265,,"Laubenstein, LNGS",,,Activity!A218,
+FieldCage,PET-Cu_glue,alternative,40K,40K,HPGe reanalysis,M,0.16,0.07,"Laubenstein, LNGS",,,Activity!A219,
+FieldCage,PET-Cu_glue,alternative,137Cs,137Cs,HPGe reanalysis,M,0.00596,0.00365,"Laubenstein, LNGS",,,Activity!A220,
+PMT,R7378A,CYGNO-04,232Th,228Ra,HPGe,M,0.011,0.001,"Laubenstein, LNGS",2023-09-18,,Activity!A151,"Hamamatsu R7378A; PMT Hamamatsu, type: R7378A"
+PMT,R7378A,CYGNO-04,232Th,228Th,HPGe,M,0.012,0.001,"Laubenstein, LNGS",2023-09-18,,Activity!A152,18/9/2023
+PMT,R7378A,CYGNO-04,238U,226Ra,HPGe,M,0.015,0.001,"Laubenstein, LNGS",2023-09-18,,Activity!A153,
+PMT,R7378A,CYGNO-04,238U,234Th,HPGe,M,0.04,0.01,"Laubenstein, LNGS",2023-09-18,,Activity!A154,
+PMT,R7378A,CYGNO-04,238U,234mPa,HPGe,L,0.061,,"Laubenstein, LNGS",2023-09-18,,Activity!A155,
+PMT,R7378A,CYGNO-04,235U,235U,HPGe,M,0.0013,0.0005,"Laubenstein, LNGS",2023-09-18,,Activity!A156,
+PMT,R7378A,CYGNO-04,137Cs,137Cs,HPGe,L,0.00052,,"Laubenstein, LNGS",2023-09-18,,Activity!A157,
+PMT,R7378A,CYGNO-04,40K,40K,HPGe,M,1.2,0.3,"Laubenstein, LNGS",2023-09-18,,Activity!A158,
+PMT,sockets_E2924-500,CYGNO-04,232Th,228Ra,HPGe,M,0.5,,"Laubenstein, LNGS",2023-09-18,,Activity!A161,Hamamatsu E2924-500 sockets + cables; 18/9/2023
+PMT,sockets_E2924-500,CYGNO-04,232Th,228Th,HPGe,M,0.54,,"Laubenstein, LNGS",2023-09-18,,Activity!A162,
+PMT,sockets_E2924-500,CYGNO-04,238U,226Ra,HPGe,M,0.5,,"Laubenstein, LNGS",2023-09-18,,Activity!A163,
+PMT,sockets_E2924-500,CYGNO-04,238U,234Th,HPGe,M,1,,"Laubenstein, LNGS",2023-09-18,,Activity!A164,
+PMT,sockets_E2924-500,CYGNO-04,238U,234mPa,HPGe,L,0.51,,"Laubenstein, LNGS",2023-09-18,,Activity!A165,
+PMT,sockets_E2924-500,CYGNO-04,235U,235U,HPGe,M,0.04,,"Laubenstein, LNGS",2023-09-18,,Activity!A166,
+PMT,sockets_E2924-500,CYGNO-04,40K,40K,HPGe,M,0.9,,"Laubenstein, LNGS",2023-09-18,,Activity!A167,
+PMT,sockets_E2924-500,CYGNO-04,137Cs,137Cs,HPGe,L,0.006,,"Laubenstein, LNGS",2023-09-18,,Activity!A168,
+Copper,Schrieber,reference,232Th,228Ra,HPGe,L,9.9e-05,,HPGe: LNGS (?); ICP-MS,,,Activity!A135,Schrieber copper (SABRE supply)
+Copper,Schrieber,reference,232Th,228Th,HPGe,L,0.00017,,HPGe: LNGS (?); ICP-MS,,,Activity!A136,
+Copper,Schrieber,reference,238U,226Ra,HPGe,L,0.0001,,HPGe: LNGS (?); ICP-MS,,,Activity!A137,
+Copper,Schrieber,reference,238U,234Th,HPGe,L,0.019,,HPGe: LNGS (?); ICP-MS,,,Activity!A138,
+Copper,Schrieber,reference,238U,234mPa,HPGe,L,0.0037,,HPGe: LNGS (?); ICP-MS,,,Activity!A139,
+Copper,Schrieber,reference,235U,235U,HPGe,L,0.00021,,HPGe: LNGS (?); ICP-MS,,,Activity!A140,
+Copper,Schrieber,reference,40K,40K,HPGe,L,0.00068,,HPGe: LNGS (?); ICP-MS,,,Activity!A141,
+Copper,Schrieber,reference,137Cs,137Cs,HPGe,L,0.00011,,HPGe: LNGS (?); ICP-MS,,,Activity!A142,
+Copper,Schrieber,reference,60Co,60Co,HPGe,L,3.1e-05,,HPGe: LNGS (?); ICP-MS,,,Activity!A143,
+Copper,Schrieber,reference,58Co,58Co,HPGe,M,0.00035,,HPGe: LNGS (?); ICP-MS,,,Activity!A144,
+Copper,Schrieber,reference,57Co,57Co,HPGe,L,0.00026,,HPGe: LNGS (?); ICP-MS,,,Activity!A145,
+Copper,Schrieber,reference,56Co,56Co,HPGe,M,6.5e-05,,HPGe: LNGS (?); ICP-MS,,,Activity!A146,
+Copper,Schrieber,reference,54Mn,54Mn,HPGe,L,4.5e-05,,HPGe: LNGS (?); ICP-MS,,,Activity!A147,
+Copper,Schrieber,reference,7Be,7Be,HPGe,L,0.00036,,HPGe: LNGS (?); ICP-MS,,,Activity!A148,
+Copper,Schrieber,reference,238U,238U,ICP-MS,M,2.45e-05,,HPGe: LNGS (?); ICP-MS,,,Activity!A201,
+Copper,Schrieber,reference,232Th,232Th,ICP-MS,M,2.85e-05,,HPGe: LNGS (?); ICP-MS,,,Activity!A202,
+Copper,Schrieber,reference,235U,235U,ICP-MS,M,2.78e-08,,HPGe: LNGS (?); ICP-MS,,,Activity!A203,
+Copper,OPERA,reference,238U,226Ra,HPGe,L,0.0001,,OPERA,,,Activity!A102,OPERA copper
+Copper,OPERA,reference,238U,234mPa,HPGe,L,0.0019,,OPERA,,,Activity!A103,
+Copper,OPERA,reference,235U,235U,HPGe,L,0.00051,,OPERA,,,Activity!A104,
+Copper,OPERA,reference,232Th,228Ra,HPGe,L,7.3e-05,,OPERA,,,Activity!A105,
+Copper,OPERA,reference,232Th,228Th,HPGe,L,6.8e-05,,OPERA,,,Activity!A106,
+Copper,OPERA,reference,40K,40K,HPGe,M,0.0004,,OPERA,,,Activity!A107,
+Copper,OPERA,reference,137Cs,137Cs,HPGe,L,2.8e-05,,OPERA,,,Activity!A108,
+Copper,OPERA,reference,60Co,60Co,HPGe,M,3.1e-05,,OPERA,,,Activity!A109,
+Copper,OPERA,reference,108mAg,108mAg,HPGe,M,0.00025,,OPERA,,,Activity!A110,
+Copper,OPERA,reference,207Bi,207Bi,HPGe,M,0.00061,,OPERA,,,Activity!A111,
+Copper,OPERA,reference,210Pb,210Pb,HPGe,M,7,,OPERA,,,Activity!A112,
+Lead,OPERA,reference,238U,226Ra,HPGe,L,0.00012,,OPERA,,,Activity!A189,OPERA lead
+Lead,OPERA,reference,238U,234Th,HPGe,L,0.0025,,OPERA,,,Activity!A190,
+Lead,OPERA,reference,238U,Pa234m,HPGe,L,0.008,,OPERA,,,Activity!A191,
+Lead,OPERA,reference,232Th,228Ra,HPGe,L,0.00018,,OPERA,,,Activity!A192,
+Lead,OPERA,reference,232Th,228Th,HPGe,L,0.00046,,OPERA,,,Activity!A193,
+Lead,OPERA,reference,235U,235U,HPGe,L,0.00012,,OPERA,,,Activity!A194,
+Lead,OPERA,reference,40K,40K,HPGe,L,0.0018,,OPERA,,,Activity!A195,
+Lead,OPERA,reference,137Cs,137Cs,HPGe,L,0.00026,,OPERA,,,Activity!A196,
+Lead,OPERA,reference,60Co,60Co,HPGe,L,1e-05,,OPERA,,,Activity!A197,
+Lead,OPERA,reference,210Pb,210Pb,HPGe,M,59,,OPERA,,,Activity!A198,
+GEM,T-REX GEM,literature,238U,238U,,L,0.01324,,TREX https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7282-6.pdf,,,Activity!A12,
+GEM,T-REX GEM,literature,232Th,232Th,,M,0.005452,,TREX https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7282-6.pdf,,,Activity!A13,
+GEM,T-REX GEM,literature,235U,235U,,M,0.02804,,TREX https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7282-6.pdf,,,Activity!A14,
+GEM,T-REX GEM,literature,40K,40K,,M,0.06308,,TREX https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7282-6.pdf,,,Activity!A15,
+GEM,T-REX GEM,literature,60Co,60Co,,L,0.002336,,TREX https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7282-6.pdf,,,Activity!A16,
+GEM,T-REX GEM,literature,137Cs,137Cs,,L,0.001558,,TREX https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7282-6.pdf,,,Activity!A17,
+Fused silica,Heraeus Suprasil fused silica,literature,238U,238U,,M,0.0001235,,Haereus Suprasil: https://www.radiopurity.org/rp/rp/_design/persephone/index.html?acrylic,,,Activity!A41,elemental U converted to 238U activity
+Fused silica,Heraeus Suprasil fused silica,literature,232Th,232Th,,M,4.065e-05,,Haereus Suprasil: https://www.radiopurity.org/rp/rp/_design/persephone/index.html?acrylic,,,Activity!A42,elemental Th converted to 232Th activity
+Fused silica,Heraeus Suprasil fused silica,literature,40K,40K,,M,0.0003096,,Haereus Suprasil: https://www.radiopurity.org/rp/rp/_design/persephone/index.html?acrylic,,,Activity!A43,elemental K converted to 40K activity
+PMMA,SNO acrylic,literature,238U,238U,,L,0.0002963,,SNO: https://www.radiopurity.org/rp/rp/_design/persephone/index.html?acrylic,,,Activity!A53,elemental U converted to 238U activity
+PMMA,SNO acrylic,literature,232Th,232Th,,L,5.691e-05,,SNO: https://www.radiopurity.org/rp/rp/_design/persephone/index.html?acrylic,,,Activity!A54,elemental Th converted to 232Th activity
+PMMA,SNO acrylic,literature,40K,40K,,L,7.121e-05,,SNO: https://www.radiopurity.org/rp/rp/_design/persephone/index.html?acrylic,,,Activity!A55,elemental K converted to 40K activity
+PMMA,SNO acrylic,literature,235U,235U,,L,9.54e-08,,SNO: https://www.radiopurity.org/rp/rp/_design/persephone/index.html?acrylic,,,Activity!A56,
+Copper,T-REX copper,literature,238U,238U,,L,1.2e-05,,Cu from TREX: https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7282-6.pdf,,,Activity!A60,
+Copper,T-REX copper,literature,232Th,232Th,,L,4.1e-06,,Cu from TREX: https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7282-6.pdf,,,Activity!A61,
+Copper,T-REX copper,literature,40K,40K,,M,6.1e-05,,Cu from TREX: https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7282-6.pdf,,,Activity!A62,
+Copper,T-REX copper,literature,60Co,60Co,,L,0.00024,,Cu from TREX: https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7282-6.pdf,,,Activity!A63,
+Copper,T-REX copper,literature,137Cs,137Cs,,L,0.00029,,Cu from TREX: https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7282-6.pdf,,,Activity!A64,
+Field cage,Resistive-sheet field cage (arXiv:1903.01663),literature,238U,238U,,L,0.0184,,https://arxiv.org/pdf/1903.01663.pdf,,,Activity!A67,
+Field cage,Resistive-sheet field cage (arXiv:1903.01663),literature,232Th,232Th,,L,0.00777,,https://arxiv.org/pdf/1903.01663.pdf,,,Activity!A68,
+Field cage,Resistive-sheet field cage (arXiv:1903.01663),literature,40K,40K,,L,0.112,,https://arxiv.org/pdf/1903.01663.pdf,,,Activity!A69,
+Field cage,Resistive-sheet field cage (arXiv:1903.01663),literature,60Co,60Co,,L,0.00254,,https://arxiv.org/pdf/1903.01663.pdf,,,Activity!A70,
+Cathode,DRIFT aluminised-mylar cathode (arXiv:1502.03535),literature,238U,238U,,M,0.9012,,https://arxiv.org/pdf/1502.03535.pdf,,,Activity!A80,
+Cathode,DRIFT aluminised-mylar cathode (arXiv:1502.03535),literature,234U,234U,,M,4.074e-05,,https://arxiv.org/pdf/1502.03535.pdf,,,Activity!A81,
+Copper,"SABRE copper, Miorini-1",literature,238U,226Ra,,L,0.0016,,SABRE - Miorini-1,,,Activity!A115,
+Copper,"SABRE copper, Miorini-1",literature,238U,234Th,,L,0.16,,SABRE - Miorini-1,,,Activity!A116,
+Copper,"SABRE copper, Miorini-1",literature,238U,234mPa,,L,0.024,,SABRE - Miorini-1,,,Activity!A117,
+Copper,"SABRE copper, Miorini-1",literature,235U,235U,,L,0.0016,,SABRE - Miorini-1,,,Activity!A118,
+Copper,"SABRE copper, Miorini-1",literature,232Th,228Ra,,L,0.00088,,SABRE - Miorini-1,,,Activity!A119,
+Copper,"SABRE copper, Miorini-1",literature,232Th,228Th,,L,0.00081,,SABRE - Miorini-1,,,Activity!A120,
+Copper,"SABRE copper, Miorini-1",literature,40K,40K,,L,0.0047,,SABRE - Miorini-1,,,Activity!A121,
+Copper,"SABRE copper, Miorini-1",literature,137Cs,137Cs,,L,0.00043,,SABRE - Miorini-1,,,Activity!A122,
+Copper,"SABRE copper, Miorini-1",literature,60Co,60Co,,L,0.00019,,SABRE - Miorini-1,,,Activity!A123,
+Copper,"SABRE copper, Miorini-1",literature,58Co,58Co,,M,0.0011,,SABRE - Miorini-1,,,Activity!A124,
+Copper,"SABRE copper, Miorini-1",literature,57Co,57Co,,L,0.0016,,SABRE - Miorini-1,,,Activity!A125,
+Copper,"SABRE copper, Miorini-1",literature,54Mn,54Mn,,M,0.0003,,SABRE - Miorini-1,,,Activity!A126,
+Copper,"SABRE copper, Miorini-good",literature,232Th,228Ra,,L,0.00045,,SABRE - Miorini-good,,,Activity!A129,
+Copper,"SABRE copper, Miorini-good",literature,238U,226Ra,,L,0.00038,,SABRE - Miorini-good,,,Activity!A130,
+Copper,"SABRE copper, Miorini-good",literature,40K,40K,,L,0.00034,,SABRE - Miorini-good,,,Activity!A131,
+Copper,"SABRE copper, Miorini-good",literature,60Co,60Co,,L,0.00045,,SABRE - Miorini-good,,,Activity!A132,
+Glue,"Henkel Araldite 2011 (Busto et al., NIM A 492 (2002) 35)",literature,238U,226Ra,,L,0.035,,https://www.sciencedirect.com/science/article/abs/pii/S0168900202012809?via%3Dihub,,,Activity!A181,D.Pinci 21/12/2024
+Glue,"Henkel Araldite 2011 (Busto et al., NIM A 492 (2002) 35)",literature,238U,226Ra,,L,0.02,,,,,Activity!A182,all products?; J. Busto et al. / Nuclear Instruments and Methods in Physics Research A 492 (2002) 35–42
+Glue,"Henkel Araldite 2011 (Busto et al., NIM A 492 (2002) 35)",literature,232Th,228Ra,,L,0.008,,,,,Activity!A183,
+Glue,"Henkel Araldite 2011 (Busto et al., NIM A 492 (2002) 35)",literature,232Th,228Th,,L,0.003,,,,,Activity!A184,
+Glue,"Henkel Araldite 2011 (Busto et al., NIM A 492 (2002) 35)",literature,40K,40K,,L,0.003,,,,,Activity!A185,
+Glue,"Henkel Araldite 2011 (Busto et al., NIM A 492 (2002) 35)",literature,137Cs,137Cs,,L,0.084,,,,,Activity!A186,

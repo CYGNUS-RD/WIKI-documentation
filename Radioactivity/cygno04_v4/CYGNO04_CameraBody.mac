@@ -1,0 +1,25 @@
+# CYGNO-04 v4 background source: CameraBody (analytic volume), written by Radioactivity/build.py
+# submit_jobs_lngs.py rewrites /gps/ion, /run/beamOn, /CYGNO/outfile and /random/setSeeds per job
+
+# GENERATION OF RADIOACTIVE PARTICLES
+/gps/particle ion
+/gps/ion 19 40
+/gps/energy 0. keV
+# uniform in camera_L: points are drawn in this box (world frame) and kept if inside the volume
+/gps/pos/shape Para
+/gps/pos/centre 0 0 -130.3 cm
+/gps/pos/halfx 6 cm
+/gps/pos/halfy 32 cm
+/gps/pos/halfz 8 cm
+/gps/pos/type Volume
+/gps/pos/confine camera_L
+
+# Physics: radioactive decay enabled
+/process/had/rdm/thresholdForVeryLongDecayTime 1.0e+60 year
+/run/initialize
+/run/verbose 0
+/event/verbose 0
+/tracking/verbose 0
+/CYGNO/outfile CYGNO04_CameraBody
+/random/setSeeds 575841909 838392975
+/run/beamOn 10000
