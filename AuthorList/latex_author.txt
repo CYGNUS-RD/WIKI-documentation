@@ -32,7 +32,6 @@
 \author[1]{R.C. Sousa \orcidlink{0009-0000-4079-5213}}
 \author[13]{N. J. C. Spooner}
 \author[4]{R. Tesauro \orcidlink{0009-0006-0722-5896}}
-\author[4]{S. Tomassini \orcidlink{0000-0001-7290-2028}}
 \affil[1]{LIBPhys; Department of Physics; University of Coimbra; 3004-516 Coimbra; Portugal}
 \affil[2]{Gran Sasso Science Institute; 67100; L'Aquila; Italy}
 \affil[3]{Istituto Nazionale di Fisica Nucleare; Laboratori Nazionali del Gran Sasso; 67100; Assergi; Italy}
